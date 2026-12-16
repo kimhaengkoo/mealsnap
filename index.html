@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>찰칵 식단 설치 안내</title>
+<style>
+  @font-face { font-family: Jua; src: url(jua.woff2) format('woff2'); font-display: swap; }
+  :root { --ink:#1E2B24; --muted:#76857C; --pri:#17A673; --pri-d:#0E8558; --kc:#E8661B; --pr:#2F6FE0; --soft:#E4F4EA; --warn:#D8412F; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:-apple-system, "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", sans-serif;
+         background:linear-gradient(#F4F7F1, #E2F2E8); color:var(--ink); font-size:17px; line-height:1.65; word-break:keep-all; }
+  h1, h2, .btn, .num, summary { font-family:Jua, sans-serif; font-weight:400; }
+  header { text-align:center; padding:34px 20px 8px; }
+  .logo { width:96px; height:96px; filter:drop-shadow(0 6px 12px rgba(20,90,50,.18)); }
+  header h1 { margin:8px 0 2px; font-size:34px; line-height:1.25; }
+  header p { margin:0; color:var(--muted); }
+  main { max-width:620px; margin:0 auto; padding:8px 16px 16px; }
+  .shots { display:block; width:100%; height:auto; margin:18px 0 6px; border-radius:22px; }
+  .card { background:#fff; border-radius:26px; padding:20px 20px 16px; margin:16px 0; box-shadow:0 6px 20px rgba(20,90,50,.10); }
+  .warn { background:#FFF4F1; }
+  .warn b { color:var(--warn); }
+  .share { background:#EEF6FF; }
+  h2 { font-size:22px; margin:0 0 10px; display:flex; align-items:center; gap:10px; }
+  .num { flex:none; width:34px; height:34px; border-radius:50%; background:var(--soft); color:var(--pri-d);
+         display:inline-flex; align-items:center; justify-content:center; font-size:19px; border:2px solid #B9E3CB; }
+  .num.red { background:var(--warn); color:#fff; border-color:var(--warn); }
+  ol, ul { padding-left:22px; margin:6px 0; }
+  li { margin:7px 0; }
+  .feat { list-style:none; padding:0; }
+  .feat li { display:flex; gap:10px; }
+  .feat li span:first-child { flex:none; }
+  .path { background:var(--soft); border-radius:14px; padding:9px 12px; font-weight:600; margin:8px 0; }
+  .btn { display:block; text-align:center; background:var(--pri); color:#fff; text-decoration:none;
+         font-size:23px; padding:16px; border-radius:22px; margin:12px 0 6px; box-shadow:0 4px 0 var(--pri-d); }
+  .btn:active { transform:translateY(2px); box-shadow:0 2px 0 var(--pri-d); }
+  .small { font-size:14px; color:var(--muted); }
+  details { background:#fff; border-radius:20px; padding:13px 18px; margin:10px 0; box-shadow:0 4px 14px rgba(20,90,50,.07); }
+  summary { cursor:pointer; font-size:18px; }
+  .qr { text-align:center; }
+  .qr img { width:200px; height:200px; image-rendering:pixelated; }
+  footer { text-align:center; color:var(--muted); font-size:13px; padding:10px 20px 30px; }
+  a { color:var(--pri-d); }
+  .kc { color:var(--kc); } .pr { color:var(--pr); }
+  :focus-visible { outline:3px solid #7fd1a8; outline-offset:3px; }
+</style>
+</head>
+<body>
+
+<header>
+  <svg viewBox="0 0 108 108" class="logo" aria-hidden="true"><rect x="4" y="4" width="100" height="100" rx="30" fill="#E4F4EA" stroke="#C6E7D3" stroke-width="1.5"/>
+    <circle cx="54" cy="54" r="19" fill="#fff" stroke="#17A673" stroke-width="4.5"/>
+    <circle cx="54" cy="54" r="9" fill="#F0742B"/><circle cx="53.1" cy="51" r="2.6" fill="#fff"/>
+    <path d="M27,37 L27,71 M23,37 L23,46 Q23,50 27,50 Q31,50 31,46 L31,37" fill="none" stroke="#1E2B24" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M79.5,36 Q84.5,40 84.5,52 L81.8,52 L81.8,71 Q81.8,72.3 80.6,72.3 Q79.5,72.3 79.5,71 Z" fill="#1E2B24"/></svg>
+  <h1>찰칵 식단</h1>
+  <p>찍으면 칼로리·단백질, 달력과 맛집지도까지</p>
+</header>
+
+<main>
+
+  <img class="shots" src="screens.jpg" width="1560" height="786" alt="앱 화면: 하루 칼로리·단백질, 달력, 음식 줄과 맛집 평점, 식단표 보내기 (예시 화면)">
+
+  <div class="card">
+    <h2>이런 앱이에요</h2>
+    <ul class="feat">
+      <li><span>📷</span><span><b>식사 찍기</b> — 사진이 폰에 있는 AI 앱(Gemini·ChatGPT 등)으로 넘어가요. AI 답을 <b>복사</b>해서 돌아오면 음식별 <b class="kc">칼로리</b>·<b class="pr">단백질</b>이 저절로 들어가요.</span></li>
+      <li><span>📅</span><span><b>달력</b>에 날마다 칼로리·단백질이 보이고, 날짜를 누르면 그날 먹은 걸 다 볼 수 있어요. <b>하루 목표</b>를 정하면 남은 양과 달성한 날을 알려 줘요.</span></li>
+      <li><span>⭐</span><span>맛있었던 곳은 <b>맛집 평점</b> — 별점·한줄평·주차 여부를 남기면 위치가 같이 저장되고, 근처 가게 이름도 찾아 줘요.</span></li>
+      <li><span>🗺️</span><span>평점 준 곳은 <b>나만의 맛집지도</b>에 모여요. 지도 앱으로 바로 열기도 돼요.</span></li>
+      <li><span>📤</span><span><b>식단표·맛집</b>을 그림 한 장 + 글로 <b>카카오톡</b>·문자에 보내요.</span></li>
+    </ul>
+    <p class="small">칼로리·단백질은 AI가 사진으로 어림한 값이라 실제와 다를 수 있어요.</p>
+  </div>
+
+  <div class="card share">
+    <h2>🔒 친구들과 공유돼요</h2>
+    <p style="margin-top:0">처음 열 때 <b>닉네임</b>을 정하면, 내 <b>식단 기록과 맛집(위치 포함)</b>이 이 앱을 만든 관리자와 친구 모임에 공유돼요.</p>
+    <ul>
+      <li><b>사진은 올라가지 않아요.</b> 사진은 폰에만 있어요.</li>
+      <li>공유되는 것: 닉네임, 하루 목표, 끼니별 음식·칼로리·단백질·메모, 맛집 평점(가게 이름·별점·한줄평·주차·위치·주소)</li>
+      <li><b>설정 → "내 식단·맛집을 친구들과 공유"</b>를 끄면 공유가 멈추고, 올라가 있던 내 기록도 지워져요.</li>
+    </ul>
+  </div>
+
+  <div class="card warn">
+    <b>⚠️ 먼저 읽어 주세요</b><br>
+    지인끼리 쓰려고 직접 만든 앱이라 플레이 스토어에 없어요. 그래서 설치할 때 폰의 보호 기능을 <b>잠깐</b> 꺼야 할 수 있어요.<br><br>
+    <b>이 페이지는 제가 직접 QR이나 링크를 보내 준 경우에만 사용하세요.</b>
+    모르는 사람이 "앱을 설치하라"며 보낸 링크는 절대 누르지 마세요.
+  </div>
+
+  <div class="card">
+    <h2><span class="num">1</span>앱 파일 받기</h2>
+    <a class="btn" href="MealSnap.apk" download>📥 찰칵 식단 받기</a>
+    <p class="small" style="text-align:center">버전 1.0 · 약 0.5MB · 안드로이드 8.0 이상 (아이폰은 안 돼요)</p>
+    <ul>
+      <li>"<b>이 파일은 위험할 수 있습니다</b>"라고 나오면 <b>그래도 다운로드</b>를 눌러요. 앱 파일이면 항상 나오는 안내예요.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2><span class="num">2</span>보호 기능 잠깐 끄기 (삼성폰)</h2>
+    <p>삼성폰은 이걸 안 끄면 설치 버튼이 막혀요.</p>
+    <div class="path">설정 → 보안 및 개인정보 보호 → 보안 위험 자동 차단 → 끄기</div>
+    <p class="small">설치하다가 "<b>기기 보호를 위해 앱 차단됨</b>"이 나오면 Play 프로텍트도 잠깐 꺼요:<br>
+      Play 스토어 → 오른쪽 위 내 사진 → Play 프로텍트 → 오른쪽 위 ⚙ → "Play 프로텍트로 앱 검사" 끄기</p>
+  </div>
+
+  <div class="card">
+    <h2><span class="num">3</span>설치하기</h2>
+    <ol>
+      <li>다운로드 완료 알림을 누르거나, <b>내 파일 → 다운로드</b>에서 <b>MealSnap.apk</b>를 눌러요.</li>
+      <li>"<b>출처를 알 수 없는 앱</b>"이 나오면 <b>설정</b> → <b>이 출처 허용</b> 켜기 → 뒤로 가기</li>
+      <li><b>설치</b>를 눌러요. 다 되면 <b>열기</b>.</li>
+    </ol>
+  </div>
+
+  <div class="card warn">
+    <h2><span class="num red">4</span>꼭! 다시 켜기</h2>
+    <p>설치가 끝나면 <b>2번에서 끈 것을 바로 다시 켜 주세요.</b> 꺼 둔 채로 두면 진짜 나쁜 앱도 막아 주지 못해요.</p>
+    <ul>
+      <li>보안 위험 자동 차단 → <b>켜기</b></li>
+      <li>Play 프로텍트로 앱 검사를 껐다면 → <b>켜기</b></li>
+      <li>3번에서 켠 "이 출처 허용" → <b>끄기</b><br>
+        <span class="small">설정 → 애플리케이션 → 오른쪽 위 ⋮ → 특별한 접근 → 출처를 알 수 없는 앱 설치</span></li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2><span class="num">5</span>시작하기</h2>
+    <ol>
+      <li>앱을 열고 <b>닉네임</b>을 적은 뒤 <b>동의하고 시작</b>.</li>
+      <li><b>설정</b>에서 <b>하루 목표</b>(칼로리·단백질)를 정하고, 계산에 쓸 <b>AI 앱</b>(Gemini 추천)을 골라요.</li>
+      <li><b>📷 식사 찍기</b> → AI 앱이 열리면 <b>보내기</b>만 눌러요. 질문 글이 안 보이면 입력 칸을 길게 눌러 <b>붙여넣기</b>(앱이 복사해 뒀어요).</li>
+      <li>AI 답을 길게 눌러 <b>복사</b> → 찰칵 식단으로 돌아오면 끝! 틀린 숫자는 눌러서 고쳐요.</li>
+      <li>맛집이었다면 아래 <b>⭐ 맛집 평점</b>의 별을 눌러요. 처음엔 <b>위치 권한</b>을 물어봐요(<b>앱 사용 중에만 허용</b>).</li>
+    </ol>
+  </div>
+
+  <details>
+    <summary>AI 앱이 없어요 / 어떤 걸 써요?</summary>
+    <p>Play 스토어에서 <b>Gemini</b>(구글) 앱을 받는 걸 추천해요. 무료로 쓸 수 있어요. ChatGPT·Claude·Copilot 앱도 돼요. 한 번 고르면 다음부터 그 앱으로 바로 넘어가요(설정에서 바꾸기).</p>
+  </details>
+  <details>
+    <summary>AI 답을 복사했는데 안 들어가요</summary>
+    <p>식사 기록을 열고 <b>📋 답 붙여넣기</b>를 누르세요. 그래도 안 되면 칸에 답을 붙여넣고 <b>넣기</b>. 답이 "음식 이름 | 양 | 칼로리 | 단백질" 꼴이면 제일 잘 읽어요. AI 앱의 <b>공유 → 찰칵 식단</b>으로 보내도 돼요.</p>
+  </details>
+  <details>
+    <summary>맛집 위치가 틀려요</summary>
+    <p>평점 칸의 <b>🗺️ 지도에서 고르기</b>로 가게 자리를 한 번 눌러 주면 돼요. 집에 와서 예전 사진에 평점을 주면 집 위치가 잡힐 수 있어요. 가게 이름이 자동으로 안 나오면 직접 적어 주세요.</p>
+  </details>
+  <details>
+    <summary>공유를 끄고 싶어요</summary>
+    <p><b>설정 → 내 식단·맛집을 친구들과 공유</b>를 끄세요. 올라가 있던 내 기록이 지워지고, 그 뒤로는 폰에만 저장돼요.</p>
+  </details>
+  <details>
+    <summary>"앱이 설치되지 않음"이 나와요</summary>
+    <p>예전에 다른 곳에서 받은 같은 이름의 앱이 있으면 그 앱을 <b>삭제</b>한 다음 다시 설치해 보세요. (삭제하면 그 폰의 기록은 지워져요)</p>
+  </details>
+  <details>
+    <summary>새 버전이 나오면요?</summary>
+    <p>이 페이지에서 똑같이 받아서 설치하면 돼요. 기록은 그대로 남아요. (2~4번 과정은 똑같이 해야 해요)</p>
+  </details>
+
+  <div class="card qr">
+    <p style="margin-top:0"><b>다른 사람에게 이 페이지 알려 주기</b></p>
+    <img src="qr.png" alt="이 페이지 QR 코드">
+    <p class="small">휴대폰 카메라로 찍으면 이 페이지가 열려요</p>
+  </div>
+
+</main>
+
+<footer>찰칵 식단 · 지인 배포용<br>지도: © OpenStreetMap 기여자 · 지도 표시: Leaflet (BSD-2) · 글꼴: 배달의민족 주아 (SIL OFL)</footer>
+</body>
+</html>
